@@ -1,0 +1,64 @@
+# How to connect Texmux teminal to cmd or any other terminal?
+
+## Termux Steps:
+
+Step 1: First update and upgrade the termux:
+
+	-> pkg update -y && pkg upgrade -y
+
+Step 2: Install `openssh` in termux:
+
+	-> pkg install openssh
+
+Step 3: get username of termux:
+
+	-> whoami
+
+Step 4: set password in termux:
+
+	-> passwd
+
+Step 5: find ip address of termux:
+
+	-> ifconfig
+
+Step 6: start ssh server in termux:
+
+	-> sshd
+
+## Connect Termux in Another Terminal (cmd/wsl/git bash)
+
+Step 1: Install openssh
+
+Step 2: connect the termux server:
+
+	-> ssh <username>@<mobile ip address> -p 8022
+
+Step 3: type `yes`
+
+Step 4: type password seted in termux terminal
+
+Step 5: Now you connected to Termux Server
+
+## How to disconnect from it and how to stop ssh in termux?
+
+### How to dissconnect from termux
+
+- From PC terminal, simply run:
+
+	-> exit
+		
+		OR PRESS
+	
+	-> ctrl + d
+
+---
+### How to stop SSH server in termux:
+
+- Option 1: Kill SSH process
+
+	-> pkill sshd
+
+- Option 2: Close Termux app
+
+	-> SSH server will stop automatically.
